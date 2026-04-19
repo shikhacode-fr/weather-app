@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Weather App</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <h2><i class="fa-solid fa-cloud-sun" style="color: #f1c40f;"></i> Live Weather</h2>
+            <div class="search-area">
+                <input type="text" id="searchCity" placeholder="Enter city name..." autocomplete="off">
+                <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <p id="error-msg"></p>
+        </div>
+
+        <p id="loading-msg">Fetching data...</p>
+
+        <div id="weather-box" class="weather-box hide">
+            <h3 id="city-title">London</h3>
+            <p id="date-time">Wed, 15 Nov</p>
+            
+            <!-- We will load the high-res weather icon from API here -->
+            <img src="" alt="weather icon" id="weather-icon">
+            <h1 id="temp">20°C</h1>
+            <p id="desc">Clear Sky</p>
+            
+            <div class="bottom-details">
+                <div class="box">
+                    <i class="fa-solid fa-water"></i>
+                    <div>
+                        <span id="humidity">50%</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-wind"></i>
+                    <div>
+                        <span id="wind">5 km/h</span>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Built with ❤️ by a Student!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
